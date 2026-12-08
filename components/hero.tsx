@@ -20,12 +20,12 @@ export function Hero() {
               Omar Gazzah
             </h1>
             <p className="text-xl font-medium text-primary sm:text-2xl">
-              Développeur Full Stack Junior
+              Développeur Full Stack
             </p>
           </div>
 
           <p className="max-w-md text-pretty leading-relaxed text-muted-foreground">
-           {"Issu d'un Mastère Lead Développeur Full Stack, je conçois et développe des applications web modernes et performantes, du front-end au back-end."}
+           {"Actuellement en Mastère Lead Développeur Full Stack, je conçois et développe des applications web modernes et performantes, du front-end au back-end."}
           </p>
 
           <div className="flex flex-wrap items-center gap-3 pt-2">
